@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "dentalk.client", "dentalk.client\dentalk.client.esproj", "{50A14B67-73A9-F33A-0B41-27979AF3B587}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DentalK.Server", "DentalK.Server\DentalK.Server.csproj", "{835C4F3A-C297-4726-B5F0-B1CA0E748EEC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{50A14B67-73A9-F33A-0B41-27979AF3B587}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50A14B67-73A9-F33A-0B41-27979AF3B587}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50A14B67-73A9-F33A-0B41-27979AF3B587}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{50A14B67-73A9-F33A-0B41-27979AF3B587}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50A14B67-73A9-F33A-0B41-27979AF3B587}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50A14B67-73A9-F33A-0B41-27979AF3B587}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{835C4F3A-C297-4726-B5F0-B1CA0E748EEC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{835C4F3A-C297-4726-B5F0-B1CA0E748EEC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{835C4F3A-C297-4726-B5F0-B1CA0E748EEC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{835C4F3A-C297-4726-B5F0-B1CA0E748EEC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {23DFA057-1980-4D50-A942-138C776554C9}
+	EndGlobalSection
+EndGlobal

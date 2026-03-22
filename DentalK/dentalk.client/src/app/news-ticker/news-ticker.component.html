@@ -1,0 +1,7 @@
+<div class="ticker-wrapper" *ngIf="news?.length">
+  <div class="ticker">
+    <span *ngFor="let new of news">
+      <a [href]="new.url" target="_blank" rel="noopener noreferrer">{{ new.title }}</a>
+    </span>
+  </div>
+</div>

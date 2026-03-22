@@ -1,0 +1,48 @@
+.login-page {
+  height: 100vh;
+  background: linear-gradient(#f2f2f2);
+}
+
+
+.login-card {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 380px;
+  transition: 0.3s;
+}
+
+  .login-card:hover {
+    transform: translateY(-5px);
+  }
+
+
+.form-control {
+  border-radius: 10px;
+  padding: 10px;
+}
+
+
+.login-btn {
+  border-radius: 10px;
+  padding: 10px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+  .login-btn:hover {
+    transform: scale(1.02);
+  }
+
+
+.dark-mode .login-card {
+  background: #1e1e1e;
+  color: white;
+}
+
+.dark-mode .form-control {
+  background: #2c2c2c;
+  color: white;
+  border: none;
+}

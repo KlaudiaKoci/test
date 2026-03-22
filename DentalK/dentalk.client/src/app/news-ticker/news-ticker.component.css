@@ -1,0 +1,58 @@
+.ticker-wrapper {
+  width: 100%;
+  overflow: hidden;
+  background-color: #f4f4f4;
+  border-left: 4px solid #007bff;
+  padding: 8px 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.ticker {
+  display: inline-block;
+  white-space: nowrap;
+  animation: scroll 25s linear infinite;
+}
+
+  .ticker span {
+    display: inline-block;
+    margin-right: 60px;
+  }
+
+  .ticker a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: 500;
+    transition: color 0.3s;
+  }
+
+    .ticker a:hover {
+      color: #0056b3;
+      text-decoration: underline;
+    }
+
+
+.ticker-wrapper:hover .ticker {
+  animation-play-state: paused;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(100%);
+  }
+
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+
+@media (max-width: 768px) {
+  .ticker-wrapper {
+    font-size: 14px;
+    padding: 6px 0;
+  }
+
+  .ticker span {
+    margin-right: 40px;
+  }
+}

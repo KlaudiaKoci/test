@@ -1,0 +1,22 @@
+.hero-slide {
+  height: 80vh;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1588776814546-1ffcf47267a5');
+  background-size: cover;
+  background-position: center;
+}
+
+.slide2 {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1581595219315-a187dd40c322');
+  background-size: cover;
+}
+
+/* DARK MODE */
+.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+  .dark-mode .card {
+    background-color: #1e1e1e;
+    color: white;
+  }

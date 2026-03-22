@@ -1,0 +1,123 @@
+<div class="container py-5">
+
+  <!-- HEADER -->
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h2 class="fw-bold">Appuntamenti</h2>
+  </div>
+
+  <!-- FORM CARD -->
+  <div class="card border-0 shadow mb-4">
+    <div class="card-body">
+
+      <h5 class="mb-4 fw-bold">
+        {{ editMode ? 'Modifica Appuntamento' : 'Nuovo Appuntamento' }}
+      </h5>
+
+      <div class="row g-3">
+
+        <div class="col-md-4">
+          <label class="form-label">Paziente</label>
+          <input class="form-control" [(ngModel)]="newApp.patientName" placeholder="Nome paziente">
+        </div>
+
+        <div class="col-md-4">
+          <label class="form-label">Telefono</label>
+          <input class="form-control" [(ngModel)]="newApp.phone" placeholder="Numero di telefono">
+        </div>
+
+        <div class="col-md-4">
+          <label class="form-label">Dottore</label>
+          <input class="form-control" [(ngModel)]="newApp.doctor" placeholder="Nome dottore">
+        </div>
+
+        <div class="col-md-3">
+          <label class="form-label">Inizio</label>
+          <input type="datetime-local" class="form-control" [(ngModel)]="newApp.start">
+        </div>
+
+        <div class="col-md-3">
+          <label class="form-label">Fine</label>
+          <input type="datetime-local" class="form-control" [(ngModel)]="newApp.end">
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Note</label>
+          <input class="form-control" [(ngModel)]="newApp.notes" placeholder="Note aggiuntive">
+        </div>
+
+      </div>
+
+      <div class="mt-4">
+        <button class="btn btn-success px-4 me-2" (click)="save()">
+          {{ editMode ? 'Aggiorna' : 'Aggiungi' }}
+        </button>
+
+        <button *ngIf="editMode" class="btn btn-outline-secondary" (click)="cancel()">
+          Annulla
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- TABLE CARD -->
+  <div class="card border-0 shadow">
+    <div class="card-body">
+
+      <h5 class="mb-3 fw-bold">Lista Appuntamenti</h5>
+
+      <div class="table-responsive">
+        <table class="table align-middle table-hover">
+
+          <thead class="table-light">
+            <tr>
+              <th>Paziente</th>
+              <th>Telefono</th>
+              <th>Dottore</th>
+              <th>Inizio</th>
+              <th>Fine</th>
+              <th>Note</th>
+              <th class="text-end">Azioni</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr *ngFor="let a of appointments" >
+
+              <td class="fw-semibold">👤 {{a.patientName}}</td>
+              <td>{{a.phone}}</td>
+              <td>
+                <span class="badge bg-primary px-3 py-2">
+                  {{a.doctor}}
+                </span>
+              </td>
+              <td>{{a.start | date:'short'}}</td>
+              <td>{{a.end | date:'short'}}</td>
+              <td>{{a.notes}}</td>
+
+              <td class="text-end">
+                <button class="btn btn-sm btn-outline-warning me-2" (click)="edit(a)">
+                  ✏️
+                </button>
+                <button class="btn btn-sm btn-outline-danger" (click)="delete(a.id)">
+                  🗑️
+                </button>
+              </td>
+
+            </tr>
+
+            <tr *ngIf="appointments.length === 0">
+              <td colspan="7" class="text-center text-muted py-4">
+                Nessun appuntamento disponibile
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+      </div>
+
+    </div>
+  </div>
+
+</div>

@@ -1,0 +1,108 @@
+<!-- HERO SLIDER -->
+<div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <div class="hero-slide d-flex align-items-center justify-content-center">
+        <div class="text-center text-white" data-aos="fade-up">
+          <h1>Il Miglior Trattamento Dentale</h1>
+          <p>Il tuo sorriso è la nostra missione</p>
+          <a class="btn btn-outline-light me-2" routerLink="/appointments">Appuntamento</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <div class="hero-slide slide2 d-flex align-items-center justify-content-center">
+        <div class="text-center text-white" data-aos="zoom-in">
+          <h1>Tecnologia Moderna</h1>
+          <p>Risultati perfetti e sicuri</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<!-- LISTA D'ATTESA -->
+<section class="container py-5">
+  <div class="row g-4">
+
+    <!-- LISTA D'ATTESA -->
+    <div class="col-md-6" data-aos="fade-right">
+
+      <h2 class="text-center mb-4">Lista d'attesa di oggi</h2>
+      <div class="card border-0 shadow h-100">
+        <div class="card-body">
+          <ul class="list-group list-group-flush mt-3">
+            <li *ngFor="let p of waiting" class="list-group-item">
+              👤 {{p.patientName}}
+            </li>
+          </ul>
+
+          <div *ngIf="waiting.length === 0" class="text-muted mt-3">
+            Nessun paziente oggi
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- NOTIZIE -->
+    <div class="col-md-6" data-aos="fade-left">
+      <h2 class="text-center mb-4">Notizie della Clinica</h2>
+      
+      <div class="card border-0 shadow h-100">
+        <div class="card-body">
+
+          <app-news-ticker></app-news-ticker>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- SERVICES -->
+<section class="container py-5">
+  <h2 class="text-center mb-4" data-aos="fade-up">I Nostri Servizi</h2>
+
+  <div class="row text-center">
+    <div class="col-md-4" data-aos="fade-right">
+      <div class="card p-3 shadow">
+        <h5>🦷 Pulizia Dentale</h5>
+        <p>Cura professionale per l’igiene orale.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4" data-aos="fade-up">
+      <div class="card p-3 shadow">
+        <h5>😁 Sbiancamento</h5>
+        <p>Un sorriso più luminoso e brillante.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4" data-aos="fade-left">
+      <div class="card p-3 shadow">
+        <h5>🛠️ Impianti Dentali</h5>
+        <p>Soluzioni moderne per denti mancanti.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="container py-5">
+  <div class="row align-items-center">
+    <div class="col-md-6" data-aos="fade-right">
+      <img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db" class="img-fluid rounded">
+    </div>
+
+    <div class="col-md-6" data-aos="fade-left">
+      <h2>Chi Siamo</h2>
+      <p>
+        La nostra clinica dentale offre servizi di alta qualità con tecnologie moderne.
+        Il nostro team di specialisti si prende cura di ogni paziente con professionalità e attenzione.
+      </p>
+    </div>
+  </div>
+</section>

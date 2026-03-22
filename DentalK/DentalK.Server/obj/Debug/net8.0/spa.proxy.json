@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "http://localhost:56459",
+"RedirectUrl": "",
+"LaunchCommand": "npm start",
+"WorkingDirectory": "C:\\Users\\Utente\\source\\repos\\test\\DentalK\\DentalK.Server\\..\\dentalk.client",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}
