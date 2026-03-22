@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DentalK.Server")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+83bcc0dec7f67cfaad577791e147d2031a69d1ab")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b16db48544d4e27921a6ef64c215c7e6565862e2")]
 [assembly: System.Reflection.AssemblyProductAttribute("DentalK.Server")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DentalK.Server")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

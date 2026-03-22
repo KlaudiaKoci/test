@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Md0ihAYEfHw=",
+  "dgSpecHash": "8SUdW2h1iaA=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Utente\\source\\repos\\test\\DentalK\\DentalK.Server\\DentalK.Server.csproj",
+  "projectFilePath": "C:\\Users\\Utente\\Source\\Repos\\test\\DentalK\\DentalK.Server\\DentalK.Server.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Utente\\.nuget\\packages\\entityframework\\6.5.1\\entityframework.6.5.1.nupkg.sha512",
     "C:\\Users\\Utente\\.nuget\\packages\\microsoft.aspnetcore.spaproxy\\8.0.25\\microsoft.aspnetcore.spaproxy.8.0.25.nupkg.sha512",
